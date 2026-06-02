@@ -1,0 +1,7 @@
+2026-06-02 17:48:55,036 - INFO - Job Started
+2026-06-02 17:48:55,040 - INFO - Config loaded | seed=42 window=5 version=v1
+2026-06-02 17:48:55,233 - INFO - Rows loaded: 10000
+2026-06-02 17:48:55,233 - INFO - Calculating rolling mean
+2026-06-02 17:48:55,239 - INFO - Generating signals
+2026-06-02 17:48:55,250 - INFO - Metrics: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': np.float64(0.4989), 'latency_ms': 210, 'seed': 42, 'status': 'success'}
+2026-06-02 17:48:55,250 - INFO - Job Completed Successfully
